@@ -1,4 +1,6 @@
 {
-  "version": "1.9.1",
-  "firmware": "firmware.bin"
+  "version": "1.7",
+  "firmware": "firmware.bin",
+  "filesystemVersion": "1.7",
+  "filesystem": "littlefs.bin"
 }
